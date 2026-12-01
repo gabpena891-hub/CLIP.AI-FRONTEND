@@ -1,6 +1,6 @@
 # Full-stream highlights update: frontend scope
 
-Status: **planned, not implemented**. Current default upload size is still 1 GiB.
+Status: **core frontend update implemented; manual browser verification pending**. The UI now supports the backend's 20-GB / 12-hour defaults, resumable uploads, automatic analysis, timestamped cue evidence, transcript pages/search, persistent selection, and selected exports. Highlight scores are explainable heuristics, not laughter detection or humor probabilities. See the backend verification notes for the passing synthetic boundary test and remaining real-stream quality checks. The delivery targets below are retained as a checklist.
 
 Accepted target: **20 GB uploads, recordings up to 12 hours, and suggestions focused on funny moments and conversations**. Automatically start whole-stream analysis after a completed and validated upload, then let the user decide which suggested clips to render/use.
 

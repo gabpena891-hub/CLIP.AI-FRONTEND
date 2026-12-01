@@ -18,7 +18,7 @@ describe('clip window rules', () => {
 })
 
 it('formats long source times without wrapping minutes', () => {
-  expect(formatTime(3661)).toBe('61:01')
+  expect(formatTime(3661)).toBe('1:01:01')
 })
 it('keeps cancellation-requested running jobs active until the worker releases them', () => {
   expect(isActive({ status: 'running', cancel_requested: true } as Job)).toBe(true)
